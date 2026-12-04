@@ -1,316 +1,206 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-social-etsy="on" data-social-instagram="off" data-social-email="off">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Flexure — Conforming wearables</title>
-<meta name="description" content="Flexure designs and 3D-prints adapters and bands that put the Casio watches and WHOOP bands you already own on your wrist the way you want to wear them.">
-<meta name="theme-color" content="#E4DFD8">
+<title>Flexure — Wrist scan</title>
+<meta name="description" content="Flexure wrist scan: two photos, the device you already wear as the ruler.">
 <link rel="canonical" href="https://flexurelabs.com/">
-
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Flexure">
-<meta property="og:title" content="Flexure — Conforming wearables">
-<meta property="og:description" content="Adapters and bands for the watches you already wear. Casio + WHOOP, designed and 3D-printed by Flexure.">
-<meta property="og:url" content="https://flexurelabs.com/">
-<meta property="og:image" content="https://flexurelabs.com/assets/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Flexure mark in warm black on stone white, with the line “Wearables that conform.”">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Flexure — Conforming wearables">
-<meta name="twitter:description" content="Adapters and bands for the watches you already wear.">
-<meta name="twitter:image" content="https://flexurelabs.com/assets/og.jpg">
-
-<link rel="icon" href="favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<meta name="theme-color" content="#0A0B0D">
+<link rel="icon" href="/favicon.ico">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://flexurelabs.com/">
+<meta property="og:title" content="Flexure — Wrist scan">
+<meta property="og:description" content="Flexure wrist scan: two photos, the device you already wear as the ruler.">
+<meta property="og:image" content="https://flexurelabs.com/assets/og.jpg">
 <link rel="preload" href="assets/fonts/worksans-regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
-
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Flexure","url":"https://flexurelabs.com/","logo":"https://flexurelabs.com/assets/icon-512.png","sameAs":["https://www.etsy.com/shop/flexurelabs","https://www.instagram.com/flexurelabs/"]}
-</script>
+<link rel="stylesheet" href="assets/scan.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#pane">Skip to the guide</a>
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="logo" href="#top" aria-label="Flexure, back to top"><img src="assets/img/mark.png" width="32" height="32" alt=""><span>Flexure</span></a>
-    <nav aria-label="Primary">
-      <ul class="nav mono">
-        <li><a href="#brand">Brand</a></li>
-        <li><a href="#products">Products</a></li>
-        <li><a href="#capabilities">Capabilities</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </div>
+<header class="top">
+  <a class="logo" href="#top" aria-label="Flexure"><img src="assets/img/mark-light.png" width="28" height="28" alt=""><span>Flexure</span></a>
 </header>
 
-<main id="main">
-  <div id="top" class="hero">
-    <div class="wrap">
-      <div class="hero-copy">
-        <p class="eyebrow mono">Flexure · flexurelabs.com</p>
-        <h1>Wearables that conform.</h1>
-        <p class="lede">We design and 3D-print adapters and bands that put the Casio watches and WHOOP bands you already own on your wrist the way you want to wear them.</p>
-        <div class="btns">
-          <a class="btn" href="#products">See the products</a>
-          <a class="btn ghost" href="https://www.etsy.com/shop/flexurelabs" rel="noopener">Shop on Etsy ↗</a>
-        </div>
+<div class="shell" id="app" data-stage="1">
+  <section class="canvas" id="canvas" aria-label="Scan canvas">
+    <div class="layer" id="layerDevice">
+      <div class="ghost" id="deviceGhost" aria-hidden="true">
+        <svg viewBox="0 0 320 200" fill="none">
+          <path class="wrist" d="M28 88C28 62 52 54 86 56L232 48C270 46 300 60 300 88V124C300 152 270 162 232 158L86 148C52 150 28 140 28 116Z"/>
+          <rect class="pod" x="136" y="72" width="36" height="64" rx="8"/>
+          <path class="band" d="M144 58L164 56L166 150L146 152Z"/>
+        </svg>
       </div>
-      <figure class="fig">
-        <div class="vid">
-        <span class="corner c1" aria-hidden="true"></span><span class="corner c2" aria-hidden="true"></span><span class="corner c3" aria-hidden="true"></span><span class="corner c4" aria-hidden="true"></span>
-        <video id="mark-loop" autoplay muted loop playsinline preload="metadata" poster="/assets/img/logo-poster.webp" width="640" height="640" aria-label="The Flexure mark turning on a turntable">
-          <source src="assets/video/logo-spin.webm" type="video/webm">
-          <source src="assets/video/logo-spin.mp4" type="video/mp4">
-        </video>
-        </div>
-        <figcaption class="mono"><span>Fig. 01</span><span>The mark, rendered from our own CAD</span></figcaption>
-      </figure>
+      <p class="canvas-hint" id="hintDevice">Choose the device on your wrist.</p>
     </div>
-  </div>
 
-  <div class="ticker mono" aria-label="What we work with">
-    <ul>
-      <li>SolidWorks CAD</li><li>FEA</li><li>3D printing</li><li>Casio F-91W · AE1200 · A158W</li><li>WHOOP</li><li>Silicone (R&amp;D)</li>
-    </ul>
-  </div>
-
-  <section id="brand" aria-labelledby="brand-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="sec-num mono">01 / Brand</span>
-        <div><h2 id="brand-h">Built to fit.</h2></div>
-      </div>
-      <div class="brand-grid">
-        <div class="story">
-          <p>Flexure makes conforming wearables: adapters and bands that keep the gear you already own on your wrist, the way you want it.</p>
-          <p>A flexure is a thin section of material that bends in place of a hinge. It’s the idea we keep coming back to: wearables that give where the wrist moves, instead of fighting it.</p>
-          <p>Today the shop is built around printed adapters for three Casio classics, the F-91W, AE1200 and A158W, that ride on a WHOOP band. Next up: a molded silicone band.</p>
-        </div>
-        <div>
-          <ol class="principles">
-            <li><span class="n mono">01</span><h3>Practical</h3><p>Parts that solve a real problem on a real wrist.</p></li>
-            <li><span class="n mono">02</span><h3>Modular</h3><p>Clip-on and swappable, so you keep the watch and band you already love.</p></li>
-            <li><span class="n mono">03</span><h3>Feedback first</h3><p>Before anything new goes on sale, we prototype it, wear it, and get real feedback.</p></li>
-            <li><span class="n mono">04</span><h3>Matte, never chrome</h3><p>Warm black, stone and burnt brown. Quiet on the wrist, quiet on the page.</p></li>
-          </ol>
-          <div class="swatches" role="list" aria-label="Brand colors">
-            <div class="sw a" role="listitem"><b>Warm black</b><span class="mono">#2A2522</span></div>
-            <div class="sw b" role="listitem"><b>Burnt brown</b><span class="mono">#4A2414</span></div>
-            <div class="sw c" role="listitem"><b>Stone white</b><span class="mono">#E4DFD8</span></div>
-          </div>
-        </div>
-      </div>
+    <div class="layer vf" id="vf2" hidden>
+      <div class="vf-empty" id="empty2"><p class="canvas-hint">Photo from directly above.</p></div>
+      <canvas id="cv2" width="10" height="10" tabindex="0" hidden aria-label="Top view photo with draggable measurement reticles. Arrow keys nudge the selected one."></canvas>
+      <div class="hud" id="hud2" hidden></div>
+      <div class="hintchip mono" id="hint2" hidden>Drag the reticles onto the edges</div>
+      <span class="synth mono" id="synth2" hidden>Synthetic illustration</span>
     </div>
-  </section>
 
-  <section id="products" aria-labelledby="products-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="sec-num mono">02 / Products</span>
-        <div>
-          <h2 id="products-h">What we make.</h2>
-          <p>Printed adapters that put a classic Casio on a WHOOP band, plus the band we’re developing next.</p>
-        </div>
-      </div>
+    <div class="layer vf" id="vf3" hidden>
+      <div class="vf-empty" id="empty3"><p class="canvas-hint">Now from the side.</p></div>
+      <canvas id="cv3" width="10" height="10" tabindex="0" hidden aria-label="Side view photo with draggable measurement reticles."></canvas>
+      <div class="hud" id="hud3" hidden></div>
+      <div class="hintchip mono" id="hint3" hidden>Drag the reticles onto the edges</div>
+      <span class="synth mono" id="synth3" hidden>Synthetic illustration</span>
+    </div>
 
-      <h3 class="group-title mono">Available on Etsy</h3>
-      <p class="avail-note">Independent third-party accessories. Not affiliated with Casio or WHOOP.</p>
-      <ul class="cards">
-        <li class="card text-only">
-          <div class="body">
-            <p class="fits mono">Casio F-91W · Available</p>
-            <h3>F-91W WHOOP adapter</h3>
-            <p>A minimalist mount that carries an F-91W on a WHOOP 5.0 band.</p>
-            <ul class="specs"><li>WHOOP 5.0</li><li>Adapter</li><li>3D-printed</li></ul>
-          </div>
-        </li>
-        <li class="card">
-          <div class="ph"><span class="tag mono">Available</span><img src="assets/img/ae1200-adapter.webp" width="900" height="655" loading="lazy" decoding="async" alt="A black 3D-printed adapter frame laid beside a Casio AE1200 World Time watch head"></div>
-          <div class="body">
-            <p class="fits mono">Casio AE1200 · AE1200WH</p>
-            <h3>AE1200 WHOOP adapter</h3>
-            <p>The same idea for the World Time classic: a printed frame and strap bars that hold an AE1200 head on a WHOOP 5.0 band. Photo shows the bare printed part next to the watch.</p>
-            <ul class="specs"><li>WHOOP 5.0</li><li>Adapter</li><li>3D-printed</li></ul>
-          </div>
-        </li>
-        <li class="card">
-          <div class="ph"><span class="tag mono">Available</span><img src="assets/img/a158w-wrist.webp" width="1200" height="900" loading="lazy" decoding="async" alt="A stainless Casio A158W on a wrist, mounted on a black WHOOP-style band"></div>
-          <div class="body">
-            <p class="fits mono">Casio A158W</p>
-            <h3>A158W WHOOP adapter</h3>
-            <p>A minimalist mount for the stainless A158W.</p>
-            <ul class="specs"><li>WHOOP 5.0</li><li>Adapter</li><li>3D-printed</li></ul>
-          </div>
-        </li>
-        <li class="card wide">
-          <div class="media">
-          <div class="ph contain"><span class="tag mono">Available</span><img src="assets/img/printed-adapter.webp" width="800" height="876" loading="lazy" decoding="async" alt="Example: a printed watch adapter on a cutting mat grid"></div>
-          <p class="cap">Example: printed adapter</p>
-          </div>
-          <div class="body">
-            <p class="fits mono">Other watch cases</p>
-            <h3>Custom watch adapters</h3>
-            <p>Have a different watch head or band? We’ve built one-off adapters to fit other case geometries. Send us the watch and the band you want to pair, and we’ll tell you what’s possible.</p>
-            <p>Every adapter starts as a SolidWorks model of your actual case, then gets printed and test-fitted before it ships.</p>
-            <ul class="specs"><li>One-offs</li><li>Modeled to your case</li><li>Via Etsy message</li></ul>
-          </div>
-        </li>
-      </ul>
-
-      <h3 class="group-title mono">In development</h3>
-      <ul class="cards">
-        <li class="card">
-          <div class="media">
-          <div class="ph"><span class="tag dev mono">Concept</span><img src="assets/img/monoband-concept.webp" width="660" height="495" loading="lazy" decoding="async" alt="Concept render of a one-piece black silicone band wrapped around a wrist"></div>
-          <p class="cap">Concept render</p>
-          </div>
-          <div class="body">
-            <p class="fits mono">WHOOP 5.0</p>
-            <h3>Monoband</h3>
-            <p>A one-piece molded silicone band that houses the WHOOP 5.0 module, closed by a small printed link and made in a range of sizes for a close fit. Ribbed wave pattern, designed for breathability, no metal hardware.</p>
-            <ul class="specs"><li>Silicone</li><li>Printed link</li><li>R&amp;D · Rv0</li></ul>
-          </div>
-        </li>
-      </ul>
-
-      <div class="shopline">
-        <a class="btn" href="https://www.etsy.com/shop/flexurelabs" rel="noopener">Visit the Etsy shop ↗</a>
-        <p class="mono">Orders, sizing and custom requests happen on Etsy.</p>
-      </div>
+    <div class="layer fit" id="fitFig" hidden aria-label="Elliptical cross-section">
+      <svg id="silEll" viewBox="0 0 460 300" role="img" aria-labelledby="ellTitle">
+        <title id="ellTitle">Elliptical wrist cross-section</title>
+        <line class="axis" id="ellAxisX" x1="92" y1="140" x2="308" y2="140"/>
+        <line class="axis" id="ellAxisY" x1="200" y1="44" x2="200" y2="236"/>
+        <g id="ellTicks" class="ticks"></g>
+        <ellipse id="ell" cx="200" cy="140" rx="96" ry="72"/>
+        <g class="dim" id="dimA">
+          <line class="guide" id="dimA0" x1="104" y1="212" x2="104" y2="234"/>
+          <line class="guide" id="dimA1" x1="296" y1="212" x2="296" y2="234"/>
+          <line id="dimALine" x1="104" y1="234" x2="296" y2="234"/>
+          <line id="dimAt0" x1="104" y1="228" x2="104" y2="240"/>
+          <line id="dimAt1" x1="296" y1="228" x2="296" y2="240"/>
+        </g>
+        <text class="dim-label" id="labA" x="200" y="256" text-anchor="middle">Width a</text>
+        <g class="dim" id="dimB">
+          <line class="guide" id="dimB0" x1="296" y1="68" x2="320" y2="68"/>
+          <line class="guide" id="dimB1" x1="296" y1="212" x2="320" y2="212"/>
+          <line id="dimBLine" x1="320" y1="68" x2="320" y2="212"/>
+          <line id="dimBt0" x1="314" y1="68" x2="326" y2="68"/>
+          <line id="dimBt1" x1="314" y1="212" x2="326" y2="212"/>
+        </g>
+        <text class="dim-label" id="labB" x="334" y="134" text-anchor="start"><tspan id="labB1" x="334">Thickness b</tspan><tspan id="labB2" x="334" dy="16">— mm</tspan></text>
+        <g id="labCwrap">
+          <rect id="labCbg" class="chip" x="152" y="128" width="96" height="24" rx="12"/>
+          <text class="dim-label c" id="labC" x="200" y="145" text-anchor="middle">C</text>
+        </g>
+      </svg>
+      <p class="fit-readout mono"><span id="silA">Width a</span><span id="silB">Thickness b</span></p>
     </div>
   </section>
 
-  <section id="capabilities" class="dark" aria-labelledby="cap-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="sec-num mono">03 / Capabilities</span>
-        <div>
-          <h2 id="cap-h">How we build it.</h2>
-          <p>A design studio with a full loop under one roof: from sketch to a part on your wrist.</p>
+  <aside class="pane" id="pane">
+    <ol class="stepper" id="stepper" aria-label="Scan progress">
+      <li><button type="button" data-go="1" class="on"><b class="mono">01</b><span>Device</span></button></li>
+      <li><button type="button" data-go="2" disabled><b class="mono">02</b><span>Top</span></button></li>
+      <li><button type="button" data-go="3" disabled><b class="mono">03</b><span>Side</span></button></li>
+      <li><button type="button" data-go="4" disabled><b class="mono">04</b><span>Fit</span></button></li>
+    </ol>
+
+    <div class="stage" id="st1">
+      <p class="kicker mono">01 — Device</p>
+      <h1>What's on your wrist?</h1>
+      <p class="sub">Its known size is the scale for both photos.</p>
+      <div class="pills" id="devPills" role="radiogroup" aria-label="Device">
+        <button type="button" class="pill on" role="radio" aria-checked="true" data-dev="whoop">WHOOP 5.0</button>
+        <button type="button" class="pill" role="radio" aria-checked="false" data-dev="f91w">F-91W</button>
+        <button type="button" class="pill" role="radio" aria-checked="false" data-dev="ae1200">AE-1200</button>
+        <button type="button" class="pill" role="radio" aria-checked="false" data-dev="a158w">A158W</button>
+        <button type="button" class="pill" role="radio" aria-checked="false" data-dev="apple">Apple Watch</button>
+        <button type="button" class="pill" role="radio" aria-checked="false" data-dev="other">Other</button>
+      </div>
+      <div class="pills small" id="appleSizes" hidden>
+        <button type="button" class="pill on" data-apple="42">42 mm</button>
+        <button type="button" class="pill" data-apple="46">46 mm</button>
+      </div>
+      <label class="fld" id="otherNameWrap" for="devName" hidden>Device name
+        <input id="devName" type="text" maxlength="40" placeholder="e.g. Garmin Fenix 7" autocomplete="off">
+      </label>
+      <div class="dims">
+        <label class="fld" for="dL">Length <i>mm</i><input id="dL" type="number" inputmode="decimal" step="0.1" min="5" max="120"></label>
+        <label class="fld" for="dW">Width <i>mm</i><input id="dW" type="number" inputmode="decimal" step="0.1" min="5" max="120"></label>
+        <label class="fld" for="dH">Height <i>mm</i><input id="dH" type="number" inputmode="decimal" step="0.1" min="0" max="40" placeholder="optional"></label>
+      </div>
+      <p class="spec"><span class="tag" id="specTag">Independent measurement</span></p>
+      <p class="hint" id="specSrc"></p>
+      <p class="hint" id="otherHint" hidden>Case edge to edge, excluding the strap. Length runs along the arm; width across the wrist.</p>
+      <div class="err" id="err1" role="alert"></div>
+      <p class="privacy" id="privacy">Photos stay on your device and are never uploaded.</p>
+      <div class="cta-row"><button class="cta" type="button" id="btnStart">Start Scan <span aria-hidden="true">→</span></button></div>
+    </div>
+
+    <div class="stage" id="st2" hidden>
+      <p class="kicker mono">02 — Top view</p>
+      <h1>From directly above.</h1>
+      <p class="sub">Mark the worn device, then wrist width <i>a</i>.</p>
+      <div class="edge-pick" id="edgePick2" role="radiogroup" aria-label="Device edge you will mark"></div>
+      <div class="pills sources">
+        <label class="pill" for="up2">Upload</label>
+        <label class="pill" for="cap2">Take photo</label>
+        <button type="button" class="pill" data-cam="2">Webcam</button>
+        <button type="button" class="pill ghost" id="sample2">Load sample</button>
+      </div>
+      <input id="up2" type="file" accept="image/*" hidden>
+      <input id="cap2" type="file" accept="image/*" capture="environment" hidden>
+      <div class="bar" id="bar2" hidden>
+        <div class="nudge" aria-label="Nudge selected reticle"><span class="mono" id="sel2">Select a reticle</span><button type="button" data-n="2" data-d="-1,0" aria-label="Left">←</button><button type="button" data-n="2" data-d="0,-1" aria-label="Up">↑</button><button type="button" data-n="2" data-d="0,1" aria-label="Down">↓</button><button type="button" data-n="2" data-d="1,0" aria-label="Right">→</button></div>
+        <button class="link" type="button" data-reset="2">Change photo</button>
+      </div>
+      <div class="err" id="err2" role="alert"></div>
+      <div class="cta-row"><button class="back" type="button" data-go="1">← Device</button><button class="cta" type="button" id="btnTo3" disabled>Continue <span aria-hidden="true">→</span></button></div>
+    </div>
+
+    <div class="stage" id="st3" hidden>
+      <p class="kicker mono">03 — Side view</p>
+      <h1>Now from the side.</h1>
+      <p class="sub">Mark thickness <i>b</i> from the underside to the skin under the device.</p>
+      <div class="edge-pick" id="edgePick3" role="radiogroup" aria-label="Device edge you will mark"></div>
+      <div class="pills sources">
+        <label class="pill" for="up3">Upload</label>
+        <label class="pill" for="cap3">Take photo</label>
+        <button type="button" class="pill" data-cam="3">Webcam</button>
+        <button type="button" class="pill ghost" id="sample3">Load sample</button>
+      </div>
+      <input id="up3" type="file" accept="image/*" hidden>
+      <input id="cap3" type="file" accept="image/*" capture="environment" hidden>
+      <div class="bar" id="bar3" hidden>
+        <div class="nudge" aria-label="Nudge selected reticle"><span class="mono" id="sel3">Select a reticle</span><button type="button" data-n="3" data-d="-1,0" aria-label="Left">←</button><button type="button" data-n="3" data-d="0,-1" aria-label="Up">↑</button><button type="button" data-n="3" data-d="0,1" aria-label="Down">↓</button><button type="button" data-n="3" data-d="1,0" aria-label="Right">→</button></div>
+        <button class="link" type="button" data-reset="3">Change photo</button>
+      </div>
+      <div class="err" id="err3" role="alert"></div>
+      <div class="cta-row"><button class="back" type="button" data-go="2">← Top</button><button class="cta" type="button" id="btnGen" disabled>See Fit <span aria-hidden="true">→</span></button></div>
+    </div>
+
+    <div class="stage" id="st4" hidden>
+      <p class="kicker mono">04 — Fit</p>
+      <div class="size-big"><span class="mono">Size</span><b id="sizeNum">—</b><span class="of mono">/ 10</span></div>
+      <p class="meas mono" id="measLine">—</p>
+      <div class="seg" id="fitSeg" role="radiogroup" aria-label="Fit"><button type="button" class="on" data-fit="snug" role="radio" aria-checked="true">Snug −3%</button><button type="button" data-fit="standard" role="radio" aria-checked="false">Standard</button></div>
+      <p class="meas mono" id="targetLine">—</p>
+      <div class="scale" id="scale" aria-label="Provisional size scale 1 to 10"></div>
+      <p class="plain" id="plain"></p>
+      <details class="drawer" id="drawer">
+        <summary>Qualification data</summary>
+        <div class="drawer-in">
+          <label class="fld" for="gt">Tape circumference <i>mm, optional</i><input id="gt" type="number" inputmode="decimal" step="0.5" min="50" max="400" placeholder="e.g. 178"></label>
+          <p class="gt-out mono" id="gtOut">Enter a tape reading to see the error.</p>
+          <pre class="json" id="jsonOut" tabindex="0"></pre>
+          <div class="row"><button type="button" class="pill on" id="btnCopy">Copy JSON</button><span class="toast mono" id="toast" role="status"></span></div>
         </div>
-      </div>
-
-      <ol class="pipeline mono" aria-label="Our process">
-        <li>Idea</li><li>CAD</li><li>Simulate (Monoband)</li><li>Print</li><li>Wear-test</li><li>Ship</li>
-      </ol>
-
-      <ol class="outline">
-        <li>
-          <div class="k mono">01 / Design</div>
-          <div><h3>CAD &amp; product design</h3><p>Every part is modeled in SolidWorks to the real case, band and module it has to fit.</p></div>
-          <div class="ev">
-            <ul>
-              <li>Adapters modeled to Casio case geometry and WHOOP band fit</li>
-              <li>Parametric iteration on fit and retention</li>
-              <li>Custom one-off adapters for other watch cases</li>
-            </ul>
-            <span class="evidence mono">In the shop today</span>
-          </div>
-        </li>
-        <li>
-          <div class="k mono">02 / Flexure</div>
-          <div><h3>Conforming &amp; compliant design</h3><p>Thin sections that bend where the body moves, in place of hinges, pins and rigid links.</p></div>
-          <div class="ev">
-            <ul>
-              <li>Linkage and latch concepts for band ends</li>
-              <li>Strap and sleeve geometry for a one-piece silicone band</li>
-              <li>Ribbed wave pattern for breathability, no hardware</li>
-            </ul>
-            <span class="evidence mono">Concept stage</span>
-          </div>
-        </li>
-        <li>
-          <div class="k mono">03 / Analysis</div>
-          <div><h3>Simulation &amp; FEA</h3><p>We model how a soft part behaves on a wrist before we make a mold.</p></div>
-          <div class="ev">
-            <ul>
-              <li>Nonlinear hyperelastic finite-element models (CalculiX) using published silicone data</li>
-              <li>Checks stretch, necking and link retention (simplified model)</li>
-              <li>First Monoband run, 7.0 in wrist, rigid-wrist model: about 12% mean strap strain; local peaks near 45% at sharp pocket corners, far below the 620% break elongation.</li>
-            </ul>
-            <span class="evidence mono">Simulation only · not yet validated</span>
-          </div>
-        </li>
-        <li>
-          <div class="k mono">04 / Make</div>
-          <div><h3>3D printing &amp; prototyping</h3><p>Designed and printed in-house, so we can change a design and test it fast.</p></div>
-          <div class="ev">
-            <ul>
-              <li>Adapters printed in-house, no outside factory</li>
-              <li>Fit prototypes for new linkage and latch ideas</li>
-              <li>Print, wear, revise</li>
-            </ul>
-            <span class="evidence mono">In the shop today</span>
-          </div>
-        </li>
-        <li>
-          <div class="k mono">05 / Material</div>
-          <div><h3>Silicone molding</h3><p>Exploring molded platinum-cure silicone for a soft, matte, close-fitting band.</p></div>
-          <div class="ev">
-            <ul>
-              <li>Plan: fewer than 10 standard sizes.</li>
-              <li>Plan: qualify on a real wrist first, then release.</li>
-            </ul>
-            <span class="evidence mono">R&amp;D</span>
-          </div>
-        </li>
-        <li>
-          <div class="k mono">06 / Story</div>
-          <div><h3>Rendering &amp; content</h3><p>We shoot, render and cut our own product films, so you can see how a part fits before you buy.</p></div>
-          <div class="ev">
-            <ul>
-              <li>Macro and on-wrist product footage, color-graded in-house</li>
-              <li>3D turntable renders, like the mark at the top of this page</li>
-              <li>Brand identity and short-form reels</li>
-            </ul>
-            <span class="evidence mono">Ongoing</span>
-          </div>
-        </li>
-      </ol>
-
-      <div class="figs">
-        <figure>
-          <div class="im"><img src="assets/img/printed-adapter.webp" width="800" height="876" loading="lazy" decoding="async" alt="Example: a printed watch adapter on a cutting mat"></div>
-          <figcaption class="mono">Fig. 02 · Example: printed adapter</figcaption>
-        </figure>
-        <figure>
-          <div class="im on-st"><img src="assets/img/fea-strain.webp" width="1120" height="930" loading="lazy" decoding="async" alt="Finite-element strain plot of a silicone band wrapped around a wrist, colored from blue (low) to red (high)"></div>
-          <figcaption class="mono">Fig. 03 · Illustrative: strain from a straight-pull simulation, mapped onto a wrist wrap (simulation only)</figcaption>
-        </figure>
-      </div>
+      </details>
+      <div class="cta-row"><button class="back" type="button" data-go="3">← Side</button><button class="cta ghost" type="button" id="btnNew">Scan another</button></div>
     </div>
-  </section>
+  </aside>
+</div>
 
-  <section id="contact" class="contact" aria-labelledby="contact-h">
-    <div class="wrap">
-      <span class="sec-num mono">04 / Contact</span>
-      <h2 id="contact-h">Need something that fits?</h2>
-      <p>Tell us the watch and the band you want to pair, and what you’d change about the way it sits. Custom requests come in through our Etsy shop.</p>
-      <div class="links">
-        <a class="btn" href="https://www.etsy.com/shop/flexurelabs" rel="noopener">Message us on Etsy ↗</a>
-        <a class="btn ghost" href="https://www.instagram.com/flexurelabs/" rel="noopener">@flexurelabs on Instagram ↗</a>
-        <a class="btn ghost" href="mailto:retromatic10@gmail.com">Email us</a>
-      </div>
-    </div>
-  </section>
-</main>
 
-<footer>
-  <div class="wrap">
-    <p class="mono">© <span id="yr">2026</span> Flexure · Boston · <a href="https://www.etsy.com/shop/flexurelabs" rel="noopener">Etsy</a> · <a href="https://www.instagram.com/flexurelabs/" rel="noopener">Instagram</a></p>
-    <p>Casio, WHOOP and the product names mentioned on this site are trademarks of their respective owners. Flexure is an independent maker and is not affiliated with, sponsored by or endorsed by Casio or WHOOP. Product names are used only to identify the products our parts are designed to fit.</p>
-  </div>
+<footer class="foot">
+  <p>WHOOP, Casio and Apple Watch are trademarks of their owners. Flexure is independent and not affiliated with them. © Flexure · Boston<span class="social" data-social="etsy"> · <a href="https://www.etsy.com/shop/flexurelabs" rel="noopener noreferrer" target="_blank">Etsy</a></span><span class="social" data-social="instagram"> · <a href="https://www.instagram.com/flexurelabs/" rel="noopener noreferrer" target="_blank">Instagram</a></span><span class="social" data-social="email"> · <a href="mailto:retromatic10@gmail.com">Email</a></span></p>
 </footer>
 
-<script src="assets/site.js" defer></script>
+<div class="cam" id="camModal" hidden role="dialog" aria-label="Webcam">
+  <video id="cam" playsinline muted></video>
+  <div class="cam-bar"><button class="cta" type="button" id="camSnap">Snapshot</button><button class="back" type="button" id="camCancel">Cancel</button></div>
+</div>
+
+<script src="assets/scan.js"></script>
 </body>
 </html>
